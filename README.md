@@ -6,7 +6,7 @@ I work on AI and data infrastructure, and I spend a lot of my time fixing bugs i
 
 ## Open-source contributions
 
-**19 merged PRs** · **86 under review** · **64 issues filed**, across 11 open-source projects from Google, Apple MLX, AWS, NVIDIA, Tesla, Ollama and Anthropic.
+**21 merged PRs** · **84 under review** · **64 issues filed**, across 11 open-source projects from Google, Apple MLX, AWS, NVIDIA, Tesla, Ollama and Anthropic.
 
 ### Merged
 
@@ -28,7 +28,9 @@ I work on AI and data infrastructure, and I spend a lot of my time fixing bugs i
 |  | [#2479](https://github.com/Neywa-Labs/mlx-vlm/pull/2479) | Documented video input for `apply_chat_template` |
 | **AWS Strands Agents** | [#5016](https://github.com/strands-agents/harness-sdk/pull/5016) | Warnings were logged for every earlier message on every request (N² log lines) |
 | **NVIDIA** | [#2476](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2476) | MCP service-account tokens had a timezone-naive expiry, so no credentials were sent |
-| **microsoft/PyRIT** | [#4804](https://github.com/microsoft/PyRIT/pull/4804) | FIX: RealtimeTarget converts mixed-case HTTPS:// endpoints to wss:// |
+| **microsoft/PyRIT** | [#4746](https://github.com/microsoft/PyRIT/pull/4746) | FIX: Reject conflicting legacy attribution labels in attack result updates before committing |
+|  | [#4745](https://github.com/microsoft/PyRIT/pull/4745) | FIX: Convert each word once when WordIndexSelectionStrategy gets a repeated index |
+|  | [#4804](https://github.com/microsoft/PyRIT/pull/4804) | FIX: RealtimeTarget converts mixed-case HTTPS:// endpoints to wss:// |
 |  | [#4620](https://github.com/microsoft/PyRIT/pull/4620) | FIX: Don't treat blocked/error responses as text in LLM converters and response converters |
 |  | [#4744](https://github.com/microsoft/PyRIT/pull/4744) | FIX: Save float-mode images as 16-bit PNG in image resizing and compression converters |
 
@@ -40,7 +42,7 @@ Google ADK merges through Copybara, so those PRs show as "Closed" on GitHub. The
 |---|---|---|
 | **AWS SageMaker Python SDK** | [42](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3Aaws%2Fsagemaker-python-sdk+author%3AAkshayShah03&type=pullrequests) | Bugs in the v3 SDK across training, serving, pipelines and core, such as a KMS key sent as a customer encryption key, `mpirun -np` given the wrong rank count, and `AsyncPredictor` hanging instead of timing out |
 | **Ollama** | [10](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3Aollama%2Follama+author%3AAkshayShah03&type=pullrequests) | Responses API text dropped next to tool calls, blobs not pruned after pull or copy, a race in blob-download cancellation |
-| **microsoft/PyRIT** | [10](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3Amicrosoft%2FPyRIT+author%3AAkshayShah03&type=pullrequests) |  |
+| **microsoft/PyRIT** | [8](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3Amicrosoft%2FPyRIT+author%3AAkshayShah03&type=pullrequests) |  |
 | **Google ADK** | [7](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3Agoogle%2Fadk-docs+repo%3Agoogle%2Fadk-python+author%3AAkshayShah03&type=pullrequests) | Workflow resume replay, keeping finished parallel tool results on abort |
 | **Tesla** | [6](https://github.com/search?q=is%3Apr+is%3Aopen+org%3Ateslamotors+author%3AAkshayShah03&type=pullrequests) | Vehicle wake-up polling, cabin overheat protection level, Kafka client errors, statsd tags, `FixedBitset` construction |
 | **MLX-VLM** | [4](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3ANeywa-Labs%2Fmlx-vlm+author%3AAkshayShah03&type=pullrequests) | Qwen3-VL embedding position IDs, GLM-OCR image input, pooling options |
