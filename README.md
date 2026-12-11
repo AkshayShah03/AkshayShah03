@@ -6,7 +6,7 @@ I work on AI and data infrastructure, and I spend a lot of my time fixing bugs i
 
 ## Open-source contributions
 
-**28 merged PRs** · **75 under review** · **67 issues filed**, across 11 open-source projects from Google, Apple MLX, AWS, NVIDIA, Tesla, Ollama and Anthropic.
+**29 merged PRs** · **75 under review** · **67 issues filed**, across 11 open-source projects from Google, Apple MLX, AWS, NVIDIA, Tesla, Ollama and Anthropic.
 
 ### Merged
 
@@ -28,7 +28,8 @@ I work on AI and data infrastructure, and I spend a lot of my time fixing bugs i
 |  | [#2479](https://github.com/Neywa-Labs/mlx-vlm/pull/2479) | Documented video input for `apply_chat_template` |
 | **AWS Strands Agents** | [#5016](https://github.com/strands-agents/harness-sdk/pull/5016) | Warnings were logged for every earlier message on every request (N² log lines) |
 | **NVIDIA** | [#2476](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2476) | MCP service-account tokens had a timezone-naive expiry, so no credentials were sent |
-| **microsoft/PyRIT** | [#4972](https://github.com/microsoft/PyRIT/pull/4972) | FIX: Keep '#', '?' and ';' in a local file's name for OpenAI file inputs |
+| **microsoft/PyRIT** | [#4973](https://github.com/microsoft/PyRIT/pull/4973) | FIX: Read Markdown emphasis around each word of the snowball openings |
+|  | [#4972](https://github.com/microsoft/PyRIT/pull/4972) | FIX: Keep '#', '?' and ';' in a local file's name for OpenAI file inputs |
 |  | [#4974](https://github.com/microsoft/PyRIT/pull/4974) | FIX: Defer Jinja filters and tests on a missing parameter in the silent template render |
 |  | [#4814](https://github.com/microsoft/PyRIT/pull/4814) | FIX: PuzzledConverter masks every copy of a chosen word in unspaced scripts |
 |  | [#4792](https://github.com/microsoft/PyRIT/pull/4792) | FIX: Match SQLite metadata filters on the value's JSON kind |
