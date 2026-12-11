@@ -6,7 +6,7 @@ I work on AI and data infrastructure, and I spend a lot of my time fixing bugs i
 
 ## Open-source contributions
 
-**26 merged PRs** · **77 under review** · **64 issues filed**, across 11 open-source projects from Google, Apple MLX, AWS, NVIDIA, Tesla, Ollama and Anthropic.
+**28 merged PRs** · **75 under review** · **67 issues filed**, across 11 open-source projects from Google, Apple MLX, AWS, NVIDIA, Tesla, Ollama and Anthropic.
 
 ### Merged
 
@@ -28,7 +28,9 @@ I work on AI and data infrastructure, and I spend a lot of my time fixing bugs i
 |  | [#2479](https://github.com/Neywa-Labs/mlx-vlm/pull/2479) | Documented video input for `apply_chat_template` |
 | **AWS Strands Agents** | [#5016](https://github.com/strands-agents/harness-sdk/pull/5016) | Warnings were logged for every earlier message on every request (N² log lines) |
 | **NVIDIA** | [#2476](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2476) | MCP service-account tokens had a timezone-naive expiry, so no credentials were sent |
-| **microsoft/PyRIT** | [#4814](https://github.com/microsoft/PyRIT/pull/4814) | FIX: PuzzledConverter masks every copy of a chosen word in unspaced scripts |
+| **microsoft/PyRIT** | [#4972](https://github.com/microsoft/PyRIT/pull/4972) | FIX: Keep '#', '?' and ';' in a local file's name for OpenAI file inputs |
+|  | [#4974](https://github.com/microsoft/PyRIT/pull/4974) | FIX: Defer Jinja filters and tests on a missing parameter in the silent template render |
+|  | [#4814](https://github.com/microsoft/PyRIT/pull/4814) | FIX: PuzzledConverter masks every copy of a chosen word in unspaced scripts |
 |  | [#4792](https://github.com/microsoft/PyRIT/pull/4792) | FIX: Match SQLite metadata filters on the value's JSON kind |
 |  | [#4765](https://github.com/microsoft/PyRIT/pull/4765) | [BREAKING] FIX: Reject re-executing an attack context that already ran |
 |  | [#4793](https://github.com/microsoft/PyRIT/pull/4793) | MAINT: Deprecate n on chat and completion targets |
@@ -50,15 +52,15 @@ Google ADK merges through Copybara, so those PRs show as "Closed" on GitHub. The
 | **Google ADK** | [8](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3Agoogle%2Fadk-docs+repo%3Agoogle%2Fadk-python+author%3AAkshayShah03&type=pullrequests) | Workflow resume replay, keeping finished parallel tool results on abort |
 | **Tesla** | [6](https://github.com/search?q=is%3Apr+is%3Aopen+org%3Ateslamotors+author%3AAkshayShah03&type=pullrequests) | Vehicle wake-up polling, cabin overheat protection level, Kafka client errors, statsd tags, `FixedBitset` construction |
 | **MLX-VLM** | [4](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3ANeywa-Labs%2Fmlx-vlm+author%3AAkshayShah03&type=pullrequests) | Qwen3-VL embedding position IDs, GLM-OCR image input, pooling options |
-| **microsoft/PyRIT** | [3](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3Amicrosoft%2FPyRIT+author%3AAkshayShah03&type=pullrequests) |  |
 | **AWS Strands Agents** | [2](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3Astrands-agents%2Fharness-sdk+author%3AAkshayShah03&type=pullrequests) | Contributor setup docs |
 | **NVIDIA** | [2](https://github.com/search?q=is%3Apr+is%3Aopen+org%3ANVIDIA+author%3AAkshayShah03&type=pullrequests) | Reproducible seeded prompts in garak, empty trailing slices in Warp |
 | **Anthropic Claude Agent SDK** | [2](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3Aanthropics%2Fclaude-agent-sdk-python+author%3AAkshayShah03&type=pullrequests) | A client disconnect race, recursive TypedDict schemas for MCP tools |
+| **microsoft/PyRIT** | [1](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3Amicrosoft%2FPyRIT+author%3AAkshayShah03&type=pullrequests) |  |
 | **anthropics/buffa** | [1](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3Aanthropics%2Fbuffa+author%3AAkshayShah03&type=pullrequests) |  |
 
 ### Issues and triage
 
-- Filed 64 issues (bug reports with reproductions, and proposals): [Google ADK](https://github.com/search?q=is%3Aissue+repo%3Agoogle%2Fadk-docs+repo%3Agoogle%2Fadk-python+author%3AAkshayShah03&type=issues) (25), [microsoft/PyRIT](https://github.com/search?q=is%3Aissue+repo%3Amicrosoft%2FPyRIT+author%3AAkshayShah03&type=issues) (15), [MLX-VLM](https://github.com/search?q=is%3Aissue+repo%3ANeywa-Labs%2Fmlx-vlm+author%3AAkshayShah03&type=issues) (4), [NVIDIA](https://github.com/search?q=is%3Aissue+org%3ANVIDIA+author%3AAkshayShah03&type=issues) (4), [AWS Strands Agents](https://github.com/search?q=is%3Aissue+repo%3Astrands-agents%2Fharness-sdk+author%3AAkshayShah03&type=issues) (3), [Tesla](https://github.com/search?q=is%3Aissue+org%3Ateslamotors+author%3AAkshayShah03&type=issues) (3), [Ollama](https://github.com/search?q=is%3Aissue+repo%3Aollama%2Follama+author%3AAkshayShah03&type=issues) (3), [microsoft/agent-framework](https://github.com/search?q=is%3Aissue+repo%3Amicrosoft%2Fagent-framework+author%3AAkshayShah03&type=issues) (3), [Anthropic Claude Agent SDK](https://github.com/search?q=is%3Aissue+repo%3Aanthropics%2Fclaude-agent-sdk-python+author%3AAkshayShah03&type=issues) (2), [MCP Python SDK](https://github.com/search?q=is%3Aissue+repo%3Amodelcontextprotocol%2Fpython-sdk+author%3AAkshayShah03&type=issues) (1), [anthropics/buffa](https://github.com/search?q=is%3Aissue+repo%3Aanthropics%2Fbuffa+author%3AAkshayShah03&type=issues) (1).
+- Filed 67 issues (bug reports with reproductions, and proposals): [Google ADK](https://github.com/search?q=is%3Aissue+repo%3Agoogle%2Fadk-docs+repo%3Agoogle%2Fadk-python+author%3AAkshayShah03&type=issues) (25), [microsoft/PyRIT](https://github.com/search?q=is%3Aissue+repo%3Amicrosoft%2FPyRIT+author%3AAkshayShah03&type=issues) (18), [MLX-VLM](https://github.com/search?q=is%3Aissue+repo%3ANeywa-Labs%2Fmlx-vlm+author%3AAkshayShah03&type=issues) (4), [NVIDIA](https://github.com/search?q=is%3Aissue+org%3ANVIDIA+author%3AAkshayShah03&type=issues) (4), [AWS Strands Agents](https://github.com/search?q=is%3Aissue+repo%3Astrands-agents%2Fharness-sdk+author%3AAkshayShah03&type=issues) (3), [Tesla](https://github.com/search?q=is%3Aissue+org%3Ateslamotors+author%3AAkshayShah03&type=issues) (3), [Ollama](https://github.com/search?q=is%3Aissue+repo%3Aollama%2Follama+author%3AAkshayShah03&type=issues) (3), [microsoft/agent-framework](https://github.com/search?q=is%3Aissue+repo%3Amicrosoft%2Fagent-framework+author%3AAkshayShah03&type=issues) (3), [Anthropic Claude Agent SDK](https://github.com/search?q=is%3Aissue+repo%3Aanthropics%2Fclaude-agent-sdk-python+author%3AAkshayShah03&type=issues) (2), [MCP Python SDK](https://github.com/search?q=is%3Aissue+repo%3Amodelcontextprotocol%2Fpython-sdk+author%3AAkshayShah03&type=issues) (1), [anthropics/buffa](https://github.com/search?q=is%3Aissue+repo%3Aanthropics%2Fbuffa+author%3AAkshayShah03&type=issues) (1).
 - Reproduced and triaged auth bugs in the [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk), and reviewed a maintainer PR there.
 
 ## Projects
@@ -74,4 +76,4 @@ Google ADK merges through Copybara, so those PRs show as "Closed" on GitHub. The
 | [**streaming-lakehouse-optimizer**](https://github.com/AkshayShah03/streaming-lakehouse-optimizer) | Postgres → Debezium → Kafka → Flink → Iceberg, with a learned layout optimizer |
 | [**incremental-vector-pipeline**](https://github.com/AkshayShah03/incremental-vector-pipeline) | CDC-driven re-embedding of only the chunks that changed, with a versioned store and instant model rollback |
 
-<sub>Updated automatically from GitHub on December 10, 2026.</sub>
+<sub>Updated automatically from GitHub on December 11, 2026.</sub>
