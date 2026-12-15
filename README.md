@@ -6,13 +6,15 @@ I work on AI and data infrastructure, and I spend a lot of my time fixing bugs i
 
 ## Open-source contributions
 
-**29 merged PRs** · **76 under review** · **67 issues filed**, across 11 open-source projects from Google, Apple MLX, AWS, NVIDIA, Tesla, Ollama and Anthropic.
+**31 merged PRs** · **75 under review** · **67 issues filed**, across 11 open-source projects from Google, Apple MLX, AWS, NVIDIA, Tesla, Ollama and Anthropic.
 
 ### Merged
 
 | Project | PR | What it fixed |
 |---|---|---|
-| **Google ADK** | [#7991](https://github.com/google/adk-python/pull/7991) ([ba142cf](https://github.com/google/adk-python/commit/ba142cf)) | Resuming a workflow re-ran a node that was still waiting for output |
+| **Google ADK** | [#7992](https://github.com/google/adk-python/pull/7992) ([cf99e9f](https://github.com/google/adk-python/commit/cf99e9f)) | fix: keep the results of finished parallel tool calls on abort |
+|  | [#8561](https://github.com/google/adk-python/pull/8561) ([42151c7](https://github.com/google/adk-python/commit/42151c7)) | fix(sessions): keep a workflow LLM node's input out of the buffered session version |
+|  | [#7991](https://github.com/google/adk-python/pull/7991) ([ba142cf](https://github.com/google/adk-python/commit/ba142cf)) | Resuming a workflow re-ran a node that was still waiting for output |
 |  | [#7729](https://github.com/google/adk-python/pull/7729) ([cbe786b](https://github.com/google/adk-python/commit/cbe786b)) | An expired OAuth2 token with no refresh token crashed the tool |
 |  | [#7663](https://github.com/google/adk-python/pull/7663) ([b981250](https://github.com/google/adk-python/commit/b981250)) | `FirestoreSessionService` returned every user's sessions for an empty user id |
 |  | [#7665](https://github.com/google/adk-python/pull/7665) ([37b1ab3](https://github.com/google/adk-python/commit/37b1ab3)) | Failed MCP tool results reached Claude marked as successes |
@@ -50,13 +52,13 @@ Google ADK merges through Copybara, so those PRs show as "Closed" on GitHub. The
 |---|---|---|
 | **AWS SageMaker Python SDK** | [39](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3Aaws%2Fsagemaker-python-sdk+author%3AAkshayShah03&type=pullrequests) | Bugs in the v3 SDK across training, serving, pipelines and core, such as a KMS key sent as a customer encryption key, `mpirun -np` given the wrong rank count, and `AsyncPredictor` hanging instead of timing out |
 | **Ollama** | [10](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3Aollama%2Follama+author%3AAkshayShah03&type=pullrequests) | Responses API text dropped next to tool calls, blobs not pruned after pull or copy, a race in blob-download cancellation |
-| **Google ADK** | [8](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3Agoogle%2Fadk-docs+repo%3Agoogle%2Fadk-python+author%3AAkshayShah03&type=pullrequests) | Workflow resume replay, keeping finished parallel tool results on abort |
+| **Google ADK** | [6](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3Agoogle%2Fadk-docs+repo%3Agoogle%2Fadk-python+author%3AAkshayShah03&type=pullrequests) | Workflow resume replay, keeping finished parallel tool results on abort |
 | **Tesla** | [6](https://github.com/search?q=is%3Apr+is%3Aopen+org%3Ateslamotors+author%3AAkshayShah03&type=pullrequests) | Vehicle wake-up polling, cabin overheat protection level, Kafka client errors, statsd tags, `FixedBitset` construction |
 | **MLX-VLM** | [4](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3ANeywa-Labs%2Fmlx-vlm+author%3AAkshayShah03&type=pullrequests) | Qwen3-VL embedding position IDs, GLM-OCR image input, pooling options |
+| **microsoft/PyRIT** | [3](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3Amicrosoft%2FPyRIT+author%3AAkshayShah03&type=pullrequests) |  |
 | **AWS Strands Agents** | [2](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3Astrands-agents%2Fharness-sdk+author%3AAkshayShah03&type=pullrequests) | Contributor setup docs |
 | **NVIDIA** | [2](https://github.com/search?q=is%3Apr+is%3Aopen+org%3ANVIDIA+author%3AAkshayShah03&type=pullrequests) | Reproducible seeded prompts in garak, empty trailing slices in Warp |
 | **Anthropic Claude Agent SDK** | [2](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3Aanthropics%2Fclaude-agent-sdk-python+author%3AAkshayShah03&type=pullrequests) | A client disconnect race, recursive TypedDict schemas for MCP tools |
-| **microsoft/PyRIT** | [2](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3Amicrosoft%2FPyRIT+author%3AAkshayShah03&type=pullrequests) |  |
 | **anthropics/buffa** | [1](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3Aanthropics%2Fbuffa+author%3AAkshayShah03&type=pullrequests) |  |
 
 ### Issues and triage
@@ -77,4 +79,4 @@ Google ADK merges through Copybara, so those PRs show as "Closed" on GitHub. The
 | [**streaming-lakehouse-optimizer**](https://github.com/AkshayShah03/streaming-lakehouse-optimizer) | Postgres → Debezium → Kafka → Flink → Iceberg, with a learned layout optimizer |
 | [**incremental-vector-pipeline**](https://github.com/AkshayShah03/incremental-vector-pipeline) | CDC-driven re-embedding of only the chunks that changed, with a versioned store and instant model rollback |
 
-<sub>Updated automatically from GitHub on December 14, 2026.</sub>
+<sub>Updated automatically from GitHub on December 15, 2026.</sub>
