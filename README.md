@@ -6,7 +6,7 @@ I work on AI and data infrastructure, and I spend a lot of my time fixing bugs i
 
 ## Open-source contributions
 
-**31 merged PRs** · **75 under review** · **67 issues filed**, across 11 open-source projects from Google, Apple MLX, AWS, NVIDIA, Tesla, Ollama and Anthropic.
+**32 merged PRs** · **74 under review** · **67 issues filed**, across 11 open-source projects from Google, Apple MLX, AWS, NVIDIA, Tesla, Ollama and Anthropic.
 
 ### Merged
 
@@ -30,7 +30,8 @@ I work on AI and data infrastructure, and I spend a lot of my time fixing bugs i
 |  | [#2479](https://github.com/Neywa-Labs/mlx-vlm/pull/2479) | Documented video input for `apply_chat_template` |
 | **AWS Strands Agents** | [#5016](https://github.com/strands-agents/harness-sdk/pull/5016) | Warnings were logged for every earlier message on every request (N² log lines) |
 | **NVIDIA** | [#2476](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2476) | MCP service-account tokens had a timezone-naive expiry, so no credentials were sent |
-| **microsoft/PyRIT** | [#4973](https://github.com/microsoft/PyRIT/pull/4973) | FIX: Read Markdown emphasis around each word of the snowball openings |
+| **microsoft/PyRIT** | [#5136](https://github.com/microsoft/PyRIT/pull/5136) | FIX: Keep a letter with a combining mark whole in the character substitution converters |
+|  | [#4973](https://github.com/microsoft/PyRIT/pull/4973) | FIX: Read Markdown emphasis around each word of the snowball openings |
 |  | [#4972](https://github.com/microsoft/PyRIT/pull/4972) | FIX: Keep '#', '?' and ';' in a local file's name for OpenAI file inputs |
 |  | [#4974](https://github.com/microsoft/PyRIT/pull/4974) | FIX: Defer Jinja filters and tests on a missing parameter in the silent template render |
 |  | [#4814](https://github.com/microsoft/PyRIT/pull/4814) | FIX: PuzzledConverter masks every copy of a chosen word in unspaced scripts |
@@ -55,10 +56,10 @@ Google ADK merges through Copybara, so those PRs show as "Closed" on GitHub. The
 | **Google ADK** | [6](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3Agoogle%2Fadk-docs+repo%3Agoogle%2Fadk-python+author%3AAkshayShah03&type=pullrequests) | Workflow resume replay, keeping finished parallel tool results on abort |
 | **Tesla** | [6](https://github.com/search?q=is%3Apr+is%3Aopen+org%3Ateslamotors+author%3AAkshayShah03&type=pullrequests) | Vehicle wake-up polling, cabin overheat protection level, Kafka client errors, statsd tags, `FixedBitset` construction |
 | **MLX-VLM** | [4](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3ANeywa-Labs%2Fmlx-vlm+author%3AAkshayShah03&type=pullrequests) | Qwen3-VL embedding position IDs, GLM-OCR image input, pooling options |
-| **microsoft/PyRIT** | [3](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3Amicrosoft%2FPyRIT+author%3AAkshayShah03&type=pullrequests) |  |
 | **AWS Strands Agents** | [2](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3Astrands-agents%2Fharness-sdk+author%3AAkshayShah03&type=pullrequests) | Contributor setup docs |
 | **NVIDIA** | [2](https://github.com/search?q=is%3Apr+is%3Aopen+org%3ANVIDIA+author%3AAkshayShah03&type=pullrequests) | Reproducible seeded prompts in garak, empty trailing slices in Warp |
 | **Anthropic Claude Agent SDK** | [2](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3Aanthropics%2Fclaude-agent-sdk-python+author%3AAkshayShah03&type=pullrequests) | A client disconnect race, recursive TypedDict schemas for MCP tools |
+| **microsoft/PyRIT** | [2](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3Amicrosoft%2FPyRIT+author%3AAkshayShah03&type=pullrequests) |  |
 | **anthropics/buffa** | [1](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3Aanthropics%2Fbuffa+author%3AAkshayShah03&type=pullrequests) |  |
 
 ### Issues and triage
