@@ -6,7 +6,7 @@ I work on AI and data infrastructure, and I spend a lot of my time fixing bugs i
 
 ## Open-source contributions
 
-**34 merged PRs** · **73 under review** · **70 issues filed**, across 12 open-source projects from Google, Apple MLX, AWS, NVIDIA, Tesla, Ollama and Anthropic.
+**35 merged PRs** · **72 under review** · **70 issues filed**, across 12 open-source projects from Google, Apple MLX, AWS, NVIDIA, Tesla, Ollama and Anthropic.
 
 ### Merged
 
@@ -46,6 +46,7 @@ I work on AI and data infrastructure, and I spend a lot of my time fixing bugs i
 |  | [#4804](https://github.com/microsoft/PyRIT/pull/4804) | FIX: RealtimeTarget converts mixed-case HTTPS:// endpoints to wss:// |
 |  | [#4620](https://github.com/microsoft/PyRIT/pull/4620) | FIX: Don't treat blocked/error responses as text in LLM converters and response converters |
 |  | [#4744](https://github.com/microsoft/PyRIT/pull/4744) | FIX: Save float-mode images as 16-bit PNG in image resizing and compression converters |
+| **anthropics/buffa** | [#818](https://github.com/anthropics/buffa/pull/818) | descriptor: resolve a name shared by two fields deterministically |
 
 Google ADK merges through Copybara, so those PRs show as "Closed" on GitHub. The commit links point to the merged change.
 
@@ -62,7 +63,6 @@ Google ADK merges through Copybara, so those PRs show as "Closed" on GitHub. The
 | **NVIDIA** | [2](https://github.com/search?q=is%3Apr+is%3Aopen+org%3ANVIDIA+author%3AAkshayShah03&type=pullrequests) | Reproducible seeded prompts in garak, empty trailing slices in Warp |
 | **Anthropic Claude Agent SDK** | [2](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3Aanthropics%2Fclaude-agent-sdk-python+author%3AAkshayShah03&type=pullrequests) | A client disconnect race, recursive TypedDict schemas for MCP tools |
 | **pytorch/pytorch** | [1](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3Apytorch%2Fpytorch+author%3AAkshayShah03&type=pullrequests) |  |
-| **anthropics/buffa** | [1](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3Aanthropics%2Fbuffa+author%3AAkshayShah03&type=pullrequests) |  |
 
 ### Issues and triage
 
@@ -82,4 +82,4 @@ Google ADK merges through Copybara, so those PRs show as "Closed" on GitHub. The
 | [**streaming-lakehouse-optimizer**](https://github.com/AkshayShah03/streaming-lakehouse-optimizer) | Postgres → Debezium → Kafka → Flink → Iceberg, with a learned layout optimizer |
 | [**incremental-vector-pipeline**](https://github.com/AkshayShah03/incremental-vector-pipeline) | CDC-driven re-embedding of only the chunks that changed, with a versioned store and instant model rollback |
 
-<sub>Updated automatically from GitHub on December 24, 2026.</sub>
+<sub>Updated automatically from GitHub on December 25, 2026.</sub>
