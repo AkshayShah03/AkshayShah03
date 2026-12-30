@@ -6,13 +6,14 @@ I work on AI and data infrastructure, and I spend a lot of my time fixing bugs i
 
 ## Open-source contributions
 
-**35 merged PRs** · **72 under review** · **70 issues filed**, across 12 open-source projects from Google, Apple MLX, AWS, NVIDIA, Tesla, Ollama and Anthropic.
+**36 merged PRs** · **71 under review** · **70 issues filed**, across 12 open-source projects from Google, Apple MLX, AWS, NVIDIA, Tesla, Ollama and Anthropic.
 
 ### Merged
 
 | Project | PR | What it fixed |
 |---|---|---|
-| **Google ADK** | [#7992](https://github.com/google/adk-python/pull/7992) ([cf99e9f](https://github.com/google/adk-python/commit/cf99e9f)) | fix: keep the results of finished parallel tool calls on abort |
+| **Google ADK** | [#8369](https://github.com/google/adk-python/pull/8369) ([c59d01d](https://github.com/google/adk-python/commit/c59d01d)) | fix(workflow): handle finished replays before scheduling new runs |
+|  | [#7992](https://github.com/google/adk-python/pull/7992) ([cf99e9f](https://github.com/google/adk-python/commit/cf99e9f)) | fix: keep the results of finished parallel tool calls on abort |
 |  | [#8561](https://github.com/google/adk-python/pull/8561) ([42151c7](https://github.com/google/adk-python/commit/42151c7)) | fix(sessions): keep a workflow LLM node's input out of the buffered session version |
 |  | [#7991](https://github.com/google/adk-python/pull/7991) ([ba142cf](https://github.com/google/adk-python/commit/ba142cf)) | Resuming a workflow re-ran a node that was still waiting for output |
 |  | [#7729](https://github.com/google/adk-python/pull/7729) ([cbe786b](https://github.com/google/adk-python/commit/cbe786b)) | An expired OAuth2 token with no refresh token crashed the tool |
@@ -56,8 +57,8 @@ Google ADK merges through Copybara, so those PRs show as "Closed" on GitHub. The
 |---|---|---|
 | **AWS SageMaker Python SDK** | [39](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3Aaws%2Fsagemaker-python-sdk+author%3AAkshayShah03&type=pullrequests) | Bugs in the v3 SDK across training, serving, pipelines and core, such as a KMS key sent as a customer encryption key, `mpirun -np` given the wrong rank count, and `AsyncPredictor` hanging instead of timing out |
 | **Ollama** | [10](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3Aollama%2Follama+author%3AAkshayShah03&type=pullrequests) | Responses API text dropped next to tool calls, blobs not pruned after pull or copy, a race in blob-download cancellation |
-| **Google ADK** | [6](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3Agoogle%2Fadk-docs+repo%3Agoogle%2Fadk-python+author%3AAkshayShah03&type=pullrequests) | Workflow resume replay, keeping finished parallel tool results on abort |
 | **Tesla** | [6](https://github.com/search?q=is%3Apr+is%3Aopen+org%3Ateslamotors+author%3AAkshayShah03&type=pullrequests) | Vehicle wake-up polling, cabin overheat protection level, Kafka client errors, statsd tags, `FixedBitset` construction |
+| **Google ADK** | [5](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3Agoogle%2Fadk-docs+repo%3Agoogle%2Fadk-python+author%3AAkshayShah03&type=pullrequests) | Workflow resume replay, keeping finished parallel tool results on abort |
 | **MLX-VLM** | [4](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3ANeywa-Labs%2Fmlx-vlm+author%3AAkshayShah03&type=pullrequests) | Qwen3-VL embedding position IDs, GLM-OCR image input, pooling options |
 | **AWS Strands Agents** | [2](https://github.com/search?q=is%3Apr+is%3Aopen+repo%3Astrands-agents%2Fharness-sdk+author%3AAkshayShah03&type=pullrequests) | Contributor setup docs |
 | **NVIDIA** | [2](https://github.com/search?q=is%3Apr+is%3Aopen+org%3ANVIDIA+author%3AAkshayShah03&type=pullrequests) | Reproducible seeded prompts in garak, empty trailing slices in Warp |
